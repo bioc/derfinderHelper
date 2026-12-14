@@ -163,11 +163,21 @@ fstats.apply <- function(
             round(max(rowSums(x)), 4) == 0
         })), "Matrix", "regular")
         if (useMethod == "regular") {
-            warning("Switching to method 'regular' because the row sums of the projection matrices are not 0. This can happen when a model matrix does not have an intercept term.")
+            cli::cli_warn(c(
+                "Switching to {.code method = 'regular'} because the row sums
+                of the projection matrices are not 0.",
+                "i" = "This can happen when a model matrix does not have an
+                intercept term."
+            ))
         }
     } else if (useMethod == "Rle") {
         if (n > 40) {
-            warning("Let n be the number of samples in the data. The implementation of method='Rle' requires n(n + 1) operations and thus gets considerably slower as n increases. Consider using chunks and method='Matrix'")
+            cli::cli_warn(c(
+                "{.code method = 'Rle'} requires n(n + 1) operations, where n
+                is the number of samples, so it gets considerably slower as n
+                increases. You have n = {n} samples.",
+                "i" = "Consider using chunks and {.code method = 'Matrix'}."
+            ))
         }
     }
 

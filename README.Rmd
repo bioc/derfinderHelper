@@ -19,6 +19,7 @@ knitr::opts_chunk$set(
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Bioc release status](http://www.bioconductor.org/shields/build/release/bioc/derfinderHelper.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/derfinderHelper)
 [![Bioc devel status](http://www.bioconductor.org/shields/build/devel/bioc/derfinderHelper.svg)](https://bioconductor.org/checkResults/devel/bioc-LATEST/derfinderHelper)
+[![R-universe checks](https://bioc.r-universe.dev/derfinderHelper/badges/checks)](https://bioc.r-universe.dev/derfinderHelper)
 [![Bioc downloads rank](https://bioconductor.org/shields/downloads/release/derfinderHelper.svg)](http://bioconductor.org/packages/stats/bioc/derfinderHelper/)
 [![Bioc support](https://bioconductor.org/shields/posts/derfinderHelper.svg)](https://support.bioconductor.org/tag/derfinderHelper)
 [![Bioc history](https://bioconductor.org/shields/years-in-bioc/derfinderHelper.svg)](https://bioconductor.org/packages/release/bioc/html/derfinderHelper.html#since)
@@ -26,6 +27,7 @@ knitr::opts_chunk$set(
 [![Bioc dependencies](https://bioconductor.org/shields/dependencies/release/derfinderHelper.svg)](https://bioconductor.org/packages/release/bioc/html/derfinderHelper.html#since)
 [![Codecov test coverage](https://codecov.io/gh/leekgroup/derfinderHelper/branch/devel/graph/badge.svg)](https://codecov.io/gh/leekgroup/derfinderHelper?branch=devel)
 [![R build status](https://github.com/leekgroup/derfinderHelper/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/leekgroup/derfinderHelper/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/leekgroup/derfinderHelper/actions/workflows/r-universe.yml/badge.svg)](https://github.com/leekgroup/derfinderHelper/actions/workflows/r-universe.yml)
 [![GitHub issues](https://img.shields.io/github/issues/leekgroup/derfinderHelper)](https://github.com/leekgroup/derfinderHelper/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/leekgroup/derfinderHelper)](https://github.com/leekgroup/derfinderHelper/pulls)
 <!-- badges: end -->

@@ -11,6 +11,8 @@ stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://
 status](http://www.bioconductor.org/shields/build/release/bioc/derfinderHelper.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/derfinderHelper)
 [![Bioc devel
 status](http://www.bioconductor.org/shields/build/devel/bioc/derfinderHelper.svg)](https://bioconductor.org/checkResults/devel/bioc-LATEST/derfinderHelper)
+[![R-universe
+checks](https://bioc.r-universe.dev/derfinderHelper/badges/checks)](https://bioc.r-universe.dev/derfinderHelper)
 [![Bioc downloads
 rank](https://bioconductor.org/shields/downloads/release/derfinderHelper.svg)](http://bioconductor.org/packages/stats/bioc/derfinderHelper/)
 [![Bioc
@@ -25,6 +27,7 @@ dependencies](https://bioconductor.org/shields/dependencies/release/derfinderHel
 coverage](https://codecov.io/gh/leekgroup/derfinderHelper/branch/devel/graph/badge.svg)](https://codecov.io/gh/leekgroup/derfinderHelper?branch=devel)
 [![R build
 status](https://github.com/leekgroup/derfinderHelper/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/leekgroup/derfinderHelper/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/leekgroup/derfinderHelper/actions/workflows/r-universe.yml/badge.svg)](https://github.com/leekgroup/derfinderHelper/actions/workflows/r-universe.yml)
 [![GitHub
 issues](https://img.shields.io/github/issues/leekgroup/derfinderHelper)](https://github.com/leekgroup/derfinderHelper/issues)
 [![GitHub

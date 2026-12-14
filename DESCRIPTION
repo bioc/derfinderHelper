@@ -1,8 +1,8 @@
 Package: derfinderHelper
 Type: Package
 Title: derfinder helper package
-Version: 1.48.0
-Date: 2021-08-05
+Version: 1.48.1
+Date: 2026-12-11
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
     = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X")),
     person(c("Andrew", "E."), "Jaffe", role = "aut",
@@ -12,9 +12,11 @@ Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
 Depends:
     R(>= 3.2.2)
 Imports:
+    cli (>= 3.6.0),
     IRanges (>= 1.99.27),
     Matrix,
     methods,
+    rlang (>= 1.0.0),
     S4Vectors (>= 0.2.2)
 Suggests:
     sessioninfo,
@@ -31,8 +33,9 @@ Description: Helper package for speeding up the derfinder package when using
     derfinder package when running the F-statistics calculation in parallel.
 License: Artistic-2.0
 LazyData: false
-URL: https://github.com/leekgroup/derfinderHelper
-BugReports: https://support.bioconductor.org/t/derfinderHelper
+URL: https://github.com/leekgroup/derfinderHelper,
+    https://leekgroup.github.io/derfinderHelper/
+BugReports: https://support.bioconductor.org/tag/derfinderHelper
 biocViews: DifferentialExpression, Sequencing, RNASeq, Software, ImmunoOncology
 RoxygenNote: 7.2.3
 Encoding: UTF-8
