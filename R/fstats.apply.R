@@ -58,7 +58,7 @@
 #' @importFrom S4Vectors Rle
 #' @importMethodsFrom S4Vectors as.numeric Reduce sapply
 #' @importMethodsFrom IRanges as.data.frame as.matrix ncol nrow which '['
-#' unlist
+#' @importMethodsFrom IRanges unlist
 #' @importFrom Matrix sparseMatrix
 #' @importMethodsFrom Matrix '%*%' drop as.matrix
 #' @import IRanges

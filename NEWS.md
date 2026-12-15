@@ -1,3 +1,13 @@
+# derfinderHelper 1.48.3
+
+INTERNAL
+
+* Wrote each `roxygen2` import tag on its own line. `roxygen2` 8 ignores
+unindented continuation lines of a multi-line `@importMethodsFrom` tag, which
+had dropped `importMethodsFrom(IRanges, unlist)` from the `NAMESPACE` in
+version 1.48.2. Nothing broke because the package also imports all of
+`IRanges`, but this restores the `NAMESPACE` and prevents future losses.
+
 # derfinderHelper 1.48.2
 
 SIGNIFICANT USER-VISIBLE CHANGES
