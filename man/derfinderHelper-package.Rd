@@ -12,7 +12,8 @@ Helper package for speeding up the derfinder package when using multiple cores. 
 Useful links:
 \itemize{
   \item \url{https://github.com/leekgroup/derfinderHelper}
-  \item Report bugs at \url{https://support.bioconductor.org/t/derfinderHelper}
+  \item \url{https://leekgroup.github.io/derfinderHelper/}
+  \item Report bugs at \url{https://support.bioconductor.org/tag/derfinderHelper}
 }
 
 }
@@ -21,8 +22,14 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Leonardo Collado-Torres \email{lcolladotor@gmail.com} (\href{https://orcid.org/0000-0003-2140-308X}{ORCID})
   \item Andrew E. Jaffe \email{andrew.jaffe@libd.org} (\href{https://orcid.org/0000-0001-6886-1454}{ORCID})
   \item Jeffrey T. Leek \email{jtleek@gmail.com} (\href{https://orcid.org/0000-0002-2873-2671}{ORCID}) [thesis advisor]
+}
+
+Other contributors:
+\itemize{
+  \item Nicholas Eagles \email{nickeagles77@gmail.com} (\href{https://orcid.org/0000-0002-9808-5254}{ORCID}) [contributor]
 }
 
 }

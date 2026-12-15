@@ -1,3 +1,10 @@
+# derfinderHelper 1.48.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `derfinderHelper`.
+
 # derfinderHelper 1.48.1
 
 * This release version now has the same code as the development version
